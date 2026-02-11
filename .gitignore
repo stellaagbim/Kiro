@@ -37,3 +37,6 @@ htmlcov/
 
 # Redis dump
 dump.rdb
+
+# Windows artifacts
+nul
